@@ -29,8 +29,8 @@
 | :--- | :--- | :--- |
 | **[Flagship Portfolio & Ajay Builds Studio](https://ajay-portfolio-delta-three.vercel.app/)** | 60-30-10 design system, `⌘K` Command Palette, Dual-Mode Inquiry Funnel & WhatsApp handoff | React, TypeScript, Tailwind CSS v4, Motion |
 | **[Sahyadri Care Clinic & Diagnostics](https://sahyadri-clinic-demo.vercel.app/)** | High-trust healthcare PWA engineered for 98–100 Lighthouse performance | React, Tailwind CSS, Vercel |
-| **Ankalage Gram Panchayat Portal** | Bilingual Marathi/English MSPRA 2.0 governance & transparency portal on ₹0 infra | React, Supabase RLS, PostgreSQL |
-| **HisabLagao (Google Play Store)** | Live, AI-first encrypted personal finance Android application | Kotlin, Android, Local-First Storage |
+| **[Ankalage Gram Panchayat Portal](https://ankalge-grampanchayat.vercel.app/)** | Bilingual Marathi/English MSPRA 2.0 governance & transparency portal on ₹0 infra | React, Supabase RLS, PostgreSQL |
+| **[HisabLagao (Google Play Store)](https://play.google.com/store/apps/details?id=com.hisablagao.ajaykoli)** | Live, AI-first encrypted personal finance Android application | Kotlin, Android, Local-First Storage |
 
 ---
 
