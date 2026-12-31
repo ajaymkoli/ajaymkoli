@@ -1,35 +1,14 @@
 <!-- Animated Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060E15,55:0F1D2B,100:10B981&height=190&section=header&text=Ajay%20Koli&fontSize=50&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=AI-First%20Developer%20%C2%B7%20Founder,%20Ajay%20Builds&descAlignY=62&descSize=16&descColor=E5C17B" width="100%" alt="Ajay Koli Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060E15,55:0F1D2B,100:10B981&height=180&section=header&text=Ajay%20Koli&fontSize=50&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=AI-First%20Developer%20%C2%B7%20Founder,%20Ajay%20Builds&descAlignY=62&descSize=16" width="100%" alt="Ajay Koli Header" />
 </div>
 
-<!-- Animated Typing Tagline -->
 <div align="center">
-  <a href="https://ajay-portfolio-delta-three.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=34D399&center=true&vCenter=true&width=700&lines=M.Sc.+Data+Science+(AI%2FML+Track)+%40+SPPU;Founder+%40+Ajay+Builds+%E2%80%94+High-Craft+Web+Systems;Researching+Hybrid+Retrieval+%26+Enterprise+RAG;Open+to+AI%2FML+Roles+%26+Select+Client+Builds" alt="Typing SVG" />
-  </a>
-</div>
 
-<br/>
+**M.Sc. Data Science (AI/ML Track) @ SPPU · Enterprise RAG Research · High-Craft Web Systems**
 
-<!-- Action & Social Badges -->
-<div align="center">
-  <a href="https://ajay-portfolio-delta-three.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=060E15" alt="Live Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ajaykoli/">
-    <img src="https://img.shields.io/badge/LinkedIn-0F1D2B?style=for-the-badge&logo=linkedin&logoColor=34D399" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/ajaybuilds.tech/">
-    <img src="https://img.shields.io/badge/@ajaybuilds.tech-0F1D2B?style=for-the-badge&logo=instagram&logoColor=E5C17B" alt="Instagram" />
-  </a>
-  <a href="https://youtube.com/@ajaybuildstech">
-    <img src="https://img.shields.io/badge/YouTube-0F1D2B?style=for-the-badge&logo=youtube&logoColor=E5C17B" alt="YouTube" />
-  </a>
-  <a href="mailto:ajaymkoli.544@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-0F1D2B?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=ajaymkoli&label=Views&color=10B981&style=for-the-badge" alt="Profile Views" />
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=060E15)](https://ajay-portfolio-delta-three.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0F1D2B?style=for-the-badge&logo=internetarchive&logoColor=34D399)](https://www.linkedin.com/in/ajaykoli/) [![Instagram](https://img.shields.io/badge/@ajaybuilds.tech-0F1D2B?style=for-the-badge&logo=instagram&logoColor=E5C17B)](https://www.instagram.com/ajaybuilds.tech/) [![YouTube](https://img.shields.io/badge/YouTube-0F1D2B?style=for-the-badge&logo=youtube&logoColor=E5C17B)](https://youtube.com/@ajaybuildstech) [![Email](https://img.shields.io/badge/Email_Me-0F1D2B?style=for-the-badge&logo=gmail&logoColor=34D399)](mailto:ajaymkoli.544@gmail.com) ![Views](https://komarev.com/ghpvc/?username=ajaymkoli&label=Views&color=10B981&style=for-the-badge)
+
 </div>
 
 ---
