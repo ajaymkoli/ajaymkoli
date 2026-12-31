@@ -1,0 +1,113 @@
+<svg width="860" height="310" viewBox="0 0 860 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060E15" />
+      <stop offset="55%" stop-color="#0B1622" />
+      <stop offset="100%" stop-color="#0F1D2B" />
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#E5C17B" />
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="860" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#1E3448" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#E5C17B" stop-opacity="0.45" />
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 70) rotate(45) scale(260 180)">
+      <stop stop-color="#10B981" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 250) rotate(45) scale(240 160)">
+      <stop stop-color="#E5C17B" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#E5C17B" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.35; transform: scale(0.85); }
+      }
+      @keyframes pulseRing {
+        0% { r: 4; opacity: 0.7; }
+        100% { r: 10; opacity: 0; }
+      }
+      @keyframes shimmer {
+        0% { opacity: 0.65; }
+        50% { opacity: 1; }
+        100% { opacity: 0.65; }
+      }
+      .dot { animation: pulseDot 2.2s ease-in-out infinite; transform-origin: 604px 31px; }
+      .ring { animation: pulseRing 2.2s cubic-bezier(0.2, 0.8, 0.2, 1) infinite; }
+      .topBar { animation: shimmer 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="858" height="308" rx="16" fill="url(#bgGrad)" stroke="url(#cardBorder)" stroke-width="1.5" />
+  <rect x="1" y="1" width="858" height="308" rx="16" fill="url(#emeraldGlow)" />
+  <rect x="1" y="1" width="858" height="308" rx="16" fill="url(#goldGlow)" />
+
+  
+  <rect class="topBar" x="24" y="1" width="812" height="2.5" rx="1.25" fill="url(#accentBar)" />
+
+  
+  <circle cx="30" cy="31" r="5" fill="#10B981" fill-opacity="0.85" />
+  <circle cx="48" cy="31" r="5" fill="#E5C17B" fill-opacity="0.85" />
+  <circle cx="66" cy="31" r="5" fill="#334155" />
+  <text x="86" y="35" fill="#94A3B8" font-size="12" class="mono">ajay@ajaybuilds.tech  —  ~/developer-profile</text>
+
+  
+  <rect x="588" y="18" width="248" height="26" rx="13" fill="#0A221D" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <circle class="ring" cx="604" cy="31" r="4" fill="none" stroke="#34D399" stroke-width="1.2" />
+  <circle class="dot" cx="604" cy="31" r="4" fill="#34D399" />
+  <text x="617" y="35" fill="#34D399" font-size="11" font-weight="600" class="mono">OPEN TO AI/ML &amp; CLIENT BUILDS</text>
+
+  <line x1="24" y1="54" x2="836" y2="54" stroke="#1E3448" stroke-width="1" />
+
+  
+  <rect x="24" y="70" width="470" height="216" rx="12" fill="#0B1622" fill-opacity="0.75" stroke="#1E3448" stroke-width="1" />
+
+  <text x="44" y="102" fill="#F8FAFC" font-size="22" font-weight="700" class="sans">Ajay Koli</text>
+  <rect x="150" y="84" width="122" height="22" rx="11" fill="#1F1B12" stroke="#E5C17B" stroke-opacity="0.5" stroke-width="1" />
+  <text x="163" y="99" fill="#E5C17B" font-size="11" font-weight="600" class="mono">AJAY BUILDS</text>
+
+  <text x="44" y="126" fill="#34D399" font-size="13" font-weight="600" class="sans">AI-First Developer  ·  M.Sc. Data Science (AI/ML Track)</text>
+
+  
+  <text x="44" y="158" fill="#64748B" font-size="11" font-weight="600" class="mono">LOCATION</text>
+  <text x="148" y="158" fill="#E2E8F0" font-size="12.5" class="sans">Pune, Maharashtra, India</text>
+
+  <text x="44" y="184" fill="#64748B" font-size="11" font-weight="600" class="mono">UNIVERSITY</text>
+  <text x="148" y="184" fill="#E2E8F0" font-size="12.5" class="sans">SPPU Dept. of Technology (2026–2028)</text>
+
+  <text x="44" y="210" fill="#64748B" font-size="11" font-weight="600" class="mono">RESEARCH</text>
+  <text x="148" y="210" fill="#E2E8F0" font-size="12.5" class="sans">Hybrid Retrieval &amp; Reranking (Enterprise RAG)</text>
+
+  <text x="44" y="236" fill="#64748B" font-size="11" font-weight="600" class="mono">STUDIO</text>
+  <text x="148" y="236" fill="#E5C17B" font-size="12.5" font-weight="500" class="sans">High-Craft Clinic &amp; Business Web Systems</text>
+
+  <text x="44" y="264" fill="#64748B" font-size="11" font-weight="600" class="mono">CONTACT</text>
+  <text x="148" y="264" fill="#34D399" font-size="12.5" class="mono">ajaymkoli.544@gmail.com</text>
+
+  
+  
+  <rect x="510" y="70" width="326" height="64" rx="10" fill="#131B24" stroke="#E5C17B" stroke-opacity="0.35" stroke-width="1" />
+  <rect x="510" y="70" width="4" height="64" rx="2" fill="#E5C17B" />
+  <text x="528" y="94" fill="#E5C17B" font-size="11" font-weight="700" class="mono">NATIONAL HONOR</text>
+  <text x="528" y="114" fill="#F8FAFC" font-size="13" font-weight="600" class="sans">AIR 2 · NCC Yachting Regatta (INS Chilika)</text>
+
+  
+  <rect x="510" y="146" width="326" height="64" rx="10" fill="#0D1C24" stroke="#10B981" stroke-opacity="0.35" stroke-width="1" />
+  <rect x="510" y="146" width="4" height="64" rx="2" fill="#10B981" />
+  <text x="528" y="170" fill="#34D399" font-size="11" font-weight="700" class="mono">CERTIFIED AI &amp; FULL-STACK</text>
+  <text x="528" y="190" fill="#F8FAFC" font-size="13" font-weight="600" class="sans">E&amp;ICT IIT Guwahati PG · Naval NCC 'C'</text>
+
+  
+  <rect x="510" y="222" width="326" height="64" rx="10" fill="#0D1C24" stroke="#34D399" stroke-opacity="0.3" stroke-width="1" />
+  <rect x="510" y="222" width="4" height="64" rx="2" fill="#34D399" />
+  <text x="528" y="246" fill="#34D399" font-size="11" font-weight="700" class="mono">SHIPPED IN PRODUCTION</text>
+  <text x="528" y="266" fill="#F8FAFC" font-size="13" font-weight="600" class="sans">Play Store App · 98–100 Lighthouse PWAs</text>
+</svg>
