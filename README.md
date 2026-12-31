@@ -13,19 +13,9 @@
 
 ---
 
-### 👨‍💻 Developer Profile
-
-```ts
-const ajay = {
-  location: "Pune, Maharashtra, India",
-  education: "M.Sc. Data Science (AI/ML Track) — SPPU Dept. of Technology",
-  studio: "Founder, Ajay Builds (@ajaybuilds.tech)",
-  currentResearch: "Hybrid Retrieval & Cross-Encoder Reranking for Enterprise RAG",
-  honors: ["All India Rank 2 — National NCC Yachting Regatta (INS Chilika)", "Naval NCC 'C' Certificate"],
-  openTo: ["AI/ML Engineering Roles", "AI-First Developer Roles", "Select Client Web & PWA Builds"],
-  contact: "ajaymkoli.544@gmail.com",
-};
-```
+<div align="center">
+  <img src="./profile-card.svg" width="100%" alt="Ajay Koli — Developer Profile" />
+</div>
 
 ---
 
